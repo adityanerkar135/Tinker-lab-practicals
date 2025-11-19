@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Languages</title>
+  <style>
+    body {
+       font-family: Arial, sans-serif;
+sans-serif;
+       background-color: #f5f7fb;
+       margin: 20px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 10px
+    }
+    .card h2 {
+      color: #0d47a1;
+      margin-top: 0;
+      padding: 20px;
+      margin: 15px 0;
+      box-shadow: 0 4px 6px
+rgba(0,0,0,0.1);;
+    }
+    .card p {
+      font-size: 15px;
+      color: #333;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #1976d2;
+      font-weight: bold;
+    }
+    .card a:hover {
+      text-decoration: underline;
+    }
+  </style>
+<\body>
+</html>
